@@ -1,16 +1,19 @@
-## Hi there 👋
+# Sup, I'm DouglasJohnson1982
 
-<!--
-**DouglasJohnson1982/DouglasJohnson1982** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer. Code and coffee.
 
-Here are some ideas to get you started:
+Machine learning engineer — Java 🔐 🎲
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Curious about:** debugging, self-hosting and databases
+
+**Tech I use:** `Zig` · `JavaScript` · `JavaScript & React` · `C` · `Go`
+
+**What I'm up to:** Learning Bash and Dart; Building a Rust rewrite of something.
+
+**About me:** Platform engineer · Swift & iOS.
+
+**Languages:** Conversational Latvian
+
+**Random fact:** I learned Git before I learned HTML.
+
+Thanks for reading — feel free to look around.
